@@ -1,0 +1,9 @@
+services:
+  careguard:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - CAREGUARD_SECRET=careguard-dev-secret
+    restart: unless-stopped

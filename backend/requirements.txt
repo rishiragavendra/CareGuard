@@ -1,0 +1,10 @@
+# CareGuard backend — minimal, fast to install.
+# Starlette is FastAPI's ASGI core (async routing + native WebSockets).
+starlette>=0.37
+uvicorn[standard]>=0.29      # [standard] pulls in websockets for the /ws stream
+pydantic>=2.5
+
+# Intelligence layer (optional at runtime — code degrades to statistical/rule
+# fallbacks if these are missing, but installing them enables the ML models).
+numpy>=1.26
+scikit-learn>=1.3
