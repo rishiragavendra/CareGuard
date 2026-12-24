@@ -1,5 +1,13 @@
 # CareGuard — Patient Safety & Emergency Orchestration Platform
 
+Emergency coordination that starts before the ambulance arrives.
+
+[![CareGuard ambulance view](docs/preview.jpg)](https://careguard-er.vercel.app)
+
+**Live:** https://careguard-er.vercel.app
+
+All patient data is synthetic. This is a prototype, not a medical device.
+
 CareGuard connects **patients, ambulances, and hospitals** — detecting clinical and
 operational risks early, coordinating emergency decisions, selecting the most
 *suitable* care destination (not merely the closest), and **preparing the hospital
